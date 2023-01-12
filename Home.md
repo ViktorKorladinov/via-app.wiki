@@ -33,4 +33,4 @@ Backend: Fixed some CORS issues. Also made the error messages more meaningful.
 
 [Link to my project](https://viktor.jware-virtual.com:8443/info)\
 [Link to swagger](https://viktor.jware-virtual.com:8443/doc)\
-[Presentation](https://docs.google.com/presentation/d/1AAr4x44cm5tqlV2ubi10bUQ9mzZhj76Ccj7P8kJo2Ps/edit#slide=id.g1cf4ec45ff3_0_58)
+[Presentation](https://docs.google.com/presentation/d/1AAr4x44cm5tqlV2ubi10bUQ9mzZhj76Ccj7P8kJo2Ps/edit?usp=sharing)
