@@ -31,4 +31,5 @@ Authentication now displays relevant errors. Map clicking and selecting is newly
 _Week 2.1._
 Backend: Fixed some CORS issues. Also made the error messages more meaningful.
 
-
+[Link to my project](https://viktor.jware-virtual.com:8443/info)\
+[Link to swagger](https://viktor.jware-virtual.com:8443/doc)
